@@ -1,0 +1,20 @@
+{
+  "short_name": "发票助手",
+  "name": "智能发票助手 (本地离线版)",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/invoice/192/192",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://picsum.photos/seed/invoice/512/512",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2563eb",
+  "background_color": "#ffffff"
+}

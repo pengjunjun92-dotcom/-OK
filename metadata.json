@@ -1,0 +1,5 @@
+{
+  "name": "智能发票助手",
+  "description": "上传发票图片或PDF，自动提取关键信息并导出为表格文件。",
+  "requestFramePermissions": []
+}
